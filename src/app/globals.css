@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/*
+  Design tokens ported directly from the approved prototype:
+  /mnt/user-data/outputs/unpanned-homepage.html (vibrant version, user-approved).
+  Do not change these values without re-approving the design direction.
+*/
+@theme {
+  --color-paper: #FBF6EC;
+  --color-paper-alt: #FFFFFF;
+  --color-ink: #17171F;
+  --color-ink-soft: #5B5A66;
+  --color-line: #E9E2D3;
+
+  --color-coral: #FF5B35;
+  --color-coral-ink: #B23A1D;
+
+  --color-home: #0EA37D;
+  --color-home-tint: #E3F6EF;
+  --color-kitchen: #FFB020;
+  --color-kitchen-tint: #FFF3DC;
+  --color-tech: #7C5CFF;
+  --color-tech-tint: #ECE7FF;
+
+  --font-display: "Clash Display", var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+
+  --radius-lg: 22px;
+  --radius-md: 14px;
+
+  --shadow-card: 0 1px 2px rgba(23,23,31,0.04), 0 12px 28px -14px rgba(23,23,31,0.18);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hype Meter — signature element, shared gradient across full + mini versions */
+.hype-track-gradient {
+  background: linear-gradient(90deg, #FF5B35 0%, #FFB020 45%, #0EA37D 100%);
+}
